@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildosky Photography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: teal;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.btn {
+    background-color: purple;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.form-reservation {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-reservation input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.form-reservation button {
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}
+</style>
+<body>
+
+<header>
+    <h1>WILDOSKY PHOTOGRAPHY</h1>
+    <nav>
+        <a href="#Accueil">Accueil</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="apropos.html">À propos</a>
+        <a href="#reservation">Réservation</a>
+    </nav>
+</header>
+
+<!-- SECTION ACCUEIL -->
+<section class="hero">
+      <h1 id="Accueil">Accueil</h1>
+
+    <h2>Capturez vos plus beaux moments</h2>
+    <p>Photographe professionnel pour mariages, anniversaires et événements.</p>
+    <a href="#reservation" class="btn">Réserver maintenant</a>
+</section>
+
+<!-- SECTION RÉSERVATION -->
+<section id="reservation">
+    <h2>Réserver une séance</h2>
+
+    <form action="traitement.php" method="POST" class="form-reservation">
+        <input type="text" name="nom" placeholder="Nom" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="date" name="date" required>
+        <input type="text" name="lieu" placeholder="Lieu de l'événement" required>
+        <input type="number" name="montant" placeholder="Montant en FCFA" required>
+
+        <button type="submit">Envoyer la réservation</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Wildosky Photography - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
