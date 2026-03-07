@@ -1,1 +1,123 @@
-
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - Wildosky Photography</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            padding: 40px 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            color: #2c3e50;
+        }
+        
+        .galerie {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .image-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background: #fff;
+        }
+        
+        .image-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        }
+        
+        .image-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌿 Wildosky Photography</h1>
+    <div class="galerie">
+        <div class="image-item">
+            <img src="image/photo1.jpg" alt="Photo 1">
+        </div>
+        <div class="image-item">
+            <img src="image/photo2.jpg" alt="Photo 2">
+        </div>
+        <div class="image-item">
+            <img src="image/photo3.jpg" alt="Photo 3">
+        </div>
+        <div class="image-item">
+            <img src="image/photo4.jpg" alt="Photo 4">
+        </div>
+        <div class="image-item">
+            <img src="image/photo5.jpg" alt="Photo 5">
+        </div>
+        <div class="image-item">
+            <img src="image/photo6.jpg" alt="Photo 6">
+        </div>
+        <div class="image-item">
+            <img src="image/photo7.jpg" alt="Photo 7">
+        </div>
+        <div class="image-item">
+            <img src="image/photo8.jpg" alt="Photo 8">
+        </div>
+        <div class="image-item">
+            <img src="image/photo9.jpg" alt="Photo 9">
+        </div>
+        <div class="image-item">
+            <img src="image/photo10.jpg" alt="Photo 10">
+        </div>
+        <div class="image-item">
+            <img src="image/photo11.jpg" alt="Photo 11">
+        </div>
+        <div class="image-item">
+            <img src="image/photo12.jpg" alt="Photo 12">
+        </div>
+        <div class="image-item">
+            <img src="image/photo13.jpg" alt="Photo 13">
+        </div>
+        <div class="image-item">
+            <img src="image/photo14.jpg" alt="Photo 14">
+        </div>
+        <div class="image-item">
+            <img src="image/photo15.jpg" alt="Photo 15">
+        </div>
+        <div class="image-item">
+            <img src="image/photo16.jpg" alt="Photo 16">
+        </div>
+        <div class="image-item">
+            <img src="image/photo17.jpg" alt="Photo 17">
+        </div>
+        <div class="image-item">
+            <img src="image/photo18.jpg" alt="Photo 18">
+        </div>
+        <div class="image-item">
+            <img src="image/photo19.jpg" alt="Photo 19">
+        </div>
+        <div class="image-item">
+            <img src="image/photo20.jpg" alt="Photo 20">
+        </div>
+    </div>
+</body>
+</html>
